@@ -1,0 +1,65 @@
+{
+  "name": "infradiagram",
+  "version": "1.0.0",
+  "description": "Generate beautiful infrastructure diagrams from code and configuration files. Supports Terraform, CloudFormation, Kubernetes, and Docker Compose.",
+  "main": "src/index.js",
+  "bin": {
+    "infradiagram": "./bin/infradiagram.js"
+  },
+  "scripts": {
+    "start": "node bin/infradiagram.js",
+    "test": "node --test test/*.test.js",
+    "lint": "eslint src/ bin/",
+    "viewer": "node src/viewer/server.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "infrastructure",
+    "diagram",
+    "terraform",
+    "cloudformation",
+    "kubernetes",
+    "docker-compose",
+    "mermaid",
+    "graphviz",
+    "plantuml",
+    "iac",
+    "infrastructure-as-code",
+    "visualization",
+    "devops",
+    "cloud"
+  ],
+  "author": "InfraDiagram Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rfaile/infradiagram.git"
+  },
+  "homepage": "https://github.com/rfaile/infradiagram#readme",
+  "bugs": {
+    "url": "https://github.com/rfaile/infradiagram/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "glob": "^10.3.10",
+    "hcl2-parser": "^1.0.3",
+    "js-yaml": "^4.1.0",
+    "open": "^10.1.0",
+    "ora": "^8.0.1",
+    "puppeteer": "^22.6.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "assets/",
+    "LICENSE",
+    "README.md"
+  ]
+}
